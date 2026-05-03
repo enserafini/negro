@@ -1,0 +1,6 @@
+﻿  ParteDeTren.cpp
+C:\Users\enzos\OneDrive\Desktop\TP3\ParteDeTren.cpp(45,68): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\enzos\OneDrive\Desktop\TP3\ParteDeTren.cpp(45,50): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\enzos\OneDrive\Desktop\TP3\ParteDeTren.cpp(65,26): warning C4244: 'return': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\enzos\OneDrive\Desktop\TP3\ParteDeTren.cpp(69,21): warning C4244: 'return': conversión de 'int' a 'float'; posible pérdida de datos
+  Template_UNL_Raylib.vcxproj -> C:\Users\enzos\OneDrive\Desktop\TP3\x64\Debug\Template_UNL_Raylib.exe
